@@ -1,7 +1,7 @@
 --- sources/TerrariaClientWindows/Terraria/Terraria.csproj
 +++ sources/TerrariaServerWindows/Terraria/Terraria.csproj
 @@ -6,27 +_,22 @@
-     <Version>1.4.6.1</Version>
+     <Version>1.4.6.2</Version>
      <Company>Re-Logic</Company>
      <Copyright>Copyright © 2026 Re-Logic</Copyright>
 -    <RootNamespace>Terraria</RootNamespace>
